@@ -1,0 +1,56 @@
+# ── Dependencies / build artifacts ────────────────────────────────────────────
+node_modules/
+dist/
+build/
+*.tsbuildinfo
+
+# ── Packaging ─────────────────────────────────────────────────────────────────
+*.tgz
+*.tar.gz
+*.zip
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ── AI agent state (never commit) ─────────────────────────────────────────────
+# pi (this project's own host agent)
+.pi/
+# Claude Code
+.claude/
+# Hermes agent
+.hermes/
+# Cursor / Copilot / Continue
+.cursor/
+.continue/
+# Generic agent working dirs
+.agent/
+agents/
+
+# ── CTF runtime artifacts (created during play, never part of the skills) ─────
+# challenge binaries, captures, wordlists, solve scripts output
+*.pcap
+*.pcapng
+*.raw
+*.dd
+*.E01
+captures/
+solves/
+flags.txt
+
+# ── Secrets & local state ─────────────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.ovpn
+*.opvn
+
+# ── OS / editor noise ─────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+*~

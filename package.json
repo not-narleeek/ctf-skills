@@ -1,0 +1,36 @@
+{
+	"name": "ctf-skills",
+	"version": "0.1.0",
+	"description": "A CTF skill collection for pi — a triage dispatcher plus 10 category specialists (web, pwn, reverse, crypto, forensics, malware, misc, OSINT, AI/ML, writeups) that route the agent to the right techniques via progressive disclosure.",
+	"keywords": [
+		"pi-package",
+		"ctf",
+		"skills",
+		"pi",
+		"security",
+		"capture-the-flag",
+		"pentest",
+		"reverse-engineering",
+		"forensics",
+		"ai-agent"
+	],
+	"license": "MIT",
+	"author": "not-narleeek",
+	"homepage": "https://github.com/not-narleeek/ctf-skills",
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/not-narleeek/ctf-skills.git"
+	},
+	"bugs": {
+		"url": "https://github.com/not-narleeek/ctf-skills/issues"
+	},
+	"files": [
+		"skills",
+		"README.md",
+		"CHANGELOG.md",
+		"LICENSE"
+	],
+	"engines": {
+		"node": ">=18"
+	}
+}
