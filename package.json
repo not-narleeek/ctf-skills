@@ -26,10 +26,14 @@
 	},
 	"files": [
 		"skills",
+		"scripts",
 		"README.md",
 		"CHANGELOG.md",
 		"LICENSE"
 	],
+	"scripts": {
+		"check-skills": "python3 scripts/validate-skills.py"
+	},
 	"engines": {
 		"node": ">=18"
 	}
